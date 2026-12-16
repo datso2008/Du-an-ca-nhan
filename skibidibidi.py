@@ -34,12 +34,12 @@ NAMES = {
 }
 
 ACTIVITIES = [
-    ("Xem Chúa tể những chiếc nhẫn: Hiệp hội nhẫn thần {n} lần", 204),
+    ("Xem {n} Movie Đô rê mon", 90),
     ("Xem {n} trận bóng rổ NBA", 145),
-    ("Bay từ Hà Nội đến Tokyo {n} lần", 300),
-    ("Nghe trọn album Dark Side of the Moon {n} lần", 43),
-    ("Đi bộ {n} vòng quanh Hồ Hoàn Kiếm", 30),
+    ("Học tiết thầy Huy Init {n} lần", 50),
+    ("Đi bộ {n} vòng quanh Ptit", 6),
     ("Ngồi ăn {n} bát phở (thong thả)", 25),
+    ("Ngủ nốt {n} tiếng còn lại",60)
 ]
 
 TITLE_FONT = ("Helvetica", 22, "bold")
