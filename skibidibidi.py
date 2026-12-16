@@ -1,12 +1,3 @@
-"""
-Một ngày của bạn đi đâu? - bản tkinter lấy cảm hứng từ
-https://neal.fun/where-does-the-day-go/
-
-24 giờ là một chiếc bình. Mỗi việc bạn làm đổ dần vào bình;
-phần còn trống chính là thời gian rảnh còn lại.
-
-Chạy:  python ngay_cua_ban.py      (chỉ cần tkinter, Python 3.8+)
-"""
 import os
 import random
 import tkinter as tk
